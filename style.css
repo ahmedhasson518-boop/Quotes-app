@@ -1,0 +1,27 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+
+.title h1{
+    font-weight: bold;
+    font-size: 5em;
+    text-transform: capitalize;
+    font-family: "Anton", sans-serif;
+}
+.title{
+
+    text-align: center;
+}
+.title p{
+    font-size: 1.8rem;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.title button{
+    background-color: blue;
+    color: white;
+    padding: 30px 90px  ;
+}
+.title button:hover{
+    background-color: green;
+}
+
